@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-cover.svg" alt="Fuika0306 - AI-native builder" width="100%" />
+  <img src="https://raw.githubusercontent.com/Fuika0306/Fuika0306/main/assets/profile-cover.svg" alt="Fuika0306 - AI-native builder" width="100%" />
 </p>
 
 <h1 align="center">Fuika0306</h1>
