@@ -1,39 +1,35 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Fuika0306/Fuika0306/main/assets/profile-cover.svg" alt="Fuika0306 - AI-native builder" width="100%" />
-</p>
+<a href="https://github.com/Fuika0306">
+  <img align="right" width="49%" src="https://github-readme-stats.vercel.app/api?username=Fuika0306&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="Fuika0306's GitHub stats" />
+</a>
 
-<h1 align="center">Fuika0306</h1>
+<a href="https://github.com/Fuika0306">
+  <img align="right" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fuika0306&layout=compact&theme=radical&hide_border=true" alt="Fuika0306's top languages" />
+</a>
 
-<p align="center">
-  <strong>AI-native builder turning ideas into usable tools.</strong><br />
-  學會使用 AI，否則會被「會用 AI 的人」取代。
-</p>
+### Hi there, I'm [Fuika0306](https://github.com/Fuika0306)! 👋
 
-<p align="center">
-  <a href="https://github.com/Fuika0306/lumiterra-cost-calculator">
-    <img src="https://img.shields.io/badge/Project-Lumiterra%20Cost%20Calculator-22c55e?style=for-the-badge&labelColor=111827" alt="Lumiterra Cost Calculator" />
-  </a>
-  <a href="https://x.com/An910306">
-    <img src="https://img.shields.io/badge/X-@An910306-38bdf8?style=for-the-badge&labelColor=111827" alt="X @An910306" />
-  </a>
-</p>
+![](https://visitor-badge.laobi.icu/badge?page_id=Fuika0306.readme)
 
----
+<a href="https://x.com/An910306">
+  <img alt="Fuika0306 | X" width="21px" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg" />
+</a>
+<a href="https://github.com/Fuika0306/lumiterra-cost-calculator">
+  <img alt="Lumiterra Cost Calculator" width="21px" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg" />
+</a>
 
-### Building
+<br />
+<br />
 
-Small web tools, calculators, and AI-assisted workflows that save time.
+學會使用 AI，否則會被「會用 AI 的人」取代。
 
-### Featured
+- 🔭 Currently building small web tools and AI-assisted workflows
+- 🧰 Featured project: [Lumiterra Cost Calculator](https://github.com/Fuika0306/lumiterra-cost-calculator)
+- 🌐 Live page: [fuika0306.github.io/lumiterra-cost-calculator](https://fuika0306.github.io/lumiterra-cost-calculator/)
 
-**[Lumiterra Cost Calculator](https://github.com/Fuika0306/lumiterra-cost-calculator)**<br />
-A browser-based calculator for faster Lumiterra cost decisions.
+**Languages and Tools:**
 
-### Stack
-
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/AI%20Workflow-8B5CF6?style=flat-square&logo=openai&logoColor=white" alt="AI workflow" />
-</p>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png" alt="HTML"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/main/topics/css/css.png" alt="CSS"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" alt="JavaScript"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png" alt="GitHub"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" alt="Git"></code>
